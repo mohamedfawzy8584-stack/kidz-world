@@ -1,0 +1,254 @@
+{
+  "app": {
+    "name": {
+      "ar": "عالم الصغار",
+      "en": "KIDZ WORLD"
+    },
+    "tagline": {
+      "ar": "عالم مليان تعلُّم ومرح",
+      "en": "A world full of learning and fun"
+    }
+  },
+  "characters": [
+    {
+      "id": "lulu",
+      "name": {
+        "ar": "لولو",
+        "en": "Lulu"
+      },
+      "species": {
+        "ar": "أسد",
+        "en": "Lion"
+      },
+      "role": {
+        "ar": "الشجاعة والقيادة",
+        "en": "Courage and leadership"
+      }
+    },
+    {
+      "id": "mimi",
+      "name": {
+        "ar": "ميمي",
+        "en": "Mimi"
+      },
+      "species": {
+        "ar": "أرنب",
+        "en": "Rabbit"
+      },
+      "role": {
+        "ar": "اللطف والتعاون",
+        "en": "Kindness and teamwork"
+      }
+    },
+    {
+      "id": "zuzu",
+      "name": {
+        "ar": "زوزو",
+        "en": "Zuzu"
+      },
+      "species": {
+        "ar": "بومة",
+        "en": "Owl"
+      },
+      "role": {
+        "ar": "حب المعرفة",
+        "en": "Curiosity and learning"
+      }
+    },
+    {
+      "id": "bunduq",
+      "name": {
+        "ar": "بندق",
+        "en": "Bunduq"
+      },
+      "species": {
+        "ar": "دب",
+        "en": "Bear"
+      },
+      "role": {
+        "ar": "الصبر والمثابرة",
+        "en": "Patience and persistence"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "letters",
+      "title": {
+        "ar": "الحروف والكلمات",
+        "en": "Letters & Words"
+      },
+      "description": {
+        "ar": "تعلم الحروف والكلمات بطريقة ممتعة",
+        "en": "Learn letters and words through play"
+      }
+    },
+    {
+      "id": "brain_games",
+      "title": {
+        "ar": "ألعاب الذكاء",
+        "en": "Brain Games"
+      },
+      "description": {
+        "ar": "فكر واكتشف وحل الألغاز",
+        "en": "Think, discover and solve puzzles"
+      }
+    },
+    {
+      "id": "science",
+      "title": {
+        "ar": "عالم العلوم",
+        "en": "Science Lab"
+      },
+      "description": {
+        "ar": "اكتشافات بسيطة عن العالم",
+        "en": "Simple discoveries about the world"
+      }
+    },
+    {
+      "id": "islamic_values",
+      "title": {
+        "ar": "قيم وقصص إسلامية",
+        "en": "Islamic Values"
+      },
+      "description": {
+        "ar": "تعلم الأخلاق الحسنة",
+        "en": "Learn good manners and values"
+      }
+    },
+    {
+      "id": "creative",
+      "title": {
+        "ar": "ركن الإبداع",
+        "en": "Creative Corner"
+      },
+      "description": {
+        "ar": "ارسم ولون وابتكر",
+        "en": "Draw, color and create"
+      }
+    },
+    {
+      "id": "math",
+      "title": {
+        "ar": "الأرقام والحساب",
+        "en": "Numbers & Math"
+      },
+      "description": {
+        "ar": "تعلم العد والجمع والطرح",
+        "en": "Learn counting, addition and subtraction"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ar_letters_01",
+      "section": "letters",
+      "age_min": 3,
+      "age_max": 6,
+      "title": {
+        "ar": "حرف الألف",
+        "en": "Letter A"
+      },
+      "body": {
+        "ar": "أ مثل أسد 🦁. انطق الحرف بصوت واضح، ثم ابحث عن أشياء أخرى تبدأ به.",
+        "en": "A is for Apple 🍎. Say the sound clearly, then find other words that begin with A."
+      }
+    },
+    {
+      "id": "science_plant_01",
+      "section": "science",
+      "age_min": 4,
+      "age_max": 8,
+      "title": {
+        "ar": "كيف ينمو النبات؟",
+        "en": "How Does a Plant Grow?"
+      },
+      "body": {
+        "ar": "يحتاج النبات إلى الماء والهواء وضوء الشمس لينمو. راقب نبتة صغيرة كل يوم.",
+        "en": "A plant needs water, air and sunlight to grow. Observe a small plant every day."
+      }
+    },
+    {
+      "id": "value_honesty_01",
+      "section": "islamic_values",
+      "age_min": 5,
+      "age_max": 12,
+      "title": {
+        "ar": "الصدق",
+        "en": "Honesty"
+      },
+      "body": {
+        "ar": "الصدق أن نقول الحقيقة ونحافظ على الأمانة. الصدق يبني الثقة بيننا.",
+        "en": "Honesty means telling the truth and being trustworthy. It helps people trust one another."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_lulu",
+      "title": {
+        "ar": "لولو والأمانة",
+        "en": "Lulu and Honesty"
+      },
+      "summary": {
+        "ar": "تعلم لولو أن يعيد الشيء إلى صاحبه.",
+        "en": "Lulu learns to return what belongs to others."
+      },
+      "age_min": 4,
+      "age_max": 8
+    },
+    {
+      "id": "story_mimi",
+      "title": {
+        "ar": "ميمي والصديق الجديد",
+        "en": "Mimi’s New Friend"
+      },
+      "summary": {
+        "ar": "كيف نرحب بالآخرين ونحترم اختلافهم.",
+        "en": "How to welcome others and respect differences."
+      },
+      "age_min": 4,
+      "age_max": 9
+    },
+    {
+      "id": "story_zuzu",
+      "title": {
+        "ar": "زوزو يحب القراءة",
+        "en": "Zuzu Loves Reading"
+      },
+      "summary": {
+        "ar": "قصة صغيرة عن حب المعرفة.",
+        "en": "A little story about loving knowledge."
+      },
+      "age_min": 5,
+      "age_max": 10
+    },
+    {
+      "id": "story_bunduq",
+      "title": {
+        "ar": "بندق يتعلم الصبر",
+        "en": "Bunduq Learns Patience"
+      },
+      "summary": {
+        "ar": "كل شيء جميل يحتاج وقتاً ومحاولة.",
+        "en": "Good things take time and practice."
+      },
+      "age_min": 5,
+      "age_max": 10
+    }
+  ],
+  "safety": {
+    "ar": [
+      "لا توجد دردشة بين الأطفال في النسخة الأولى.",
+      "لا توجد مشاركة عامة أو ملفات شخصية للأطفال.",
+      "لا تجمع النسخة التجريبية بيانات شخصية.",
+      "ينبغي إشراف ولي الأمر على استخدام الطفل."
+    ],
+    "en": [
+      "No child-to-child chat in the first release.",
+      "No public sharing or child profiles.",
+      "The demo does not collect personal data.",
+      "Parent or guardian supervision is recommended."
+    ]
+  }
+}
