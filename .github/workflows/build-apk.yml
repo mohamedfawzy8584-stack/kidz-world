@@ -1,0 +1,50 @@
+name: Build KIDZ WORLD APK
+
+# Builds a genuine release APK with the official Flutter/Gradle pipeline
+# (flutter build apk --release) on GitHub's servers, and uploads it as an
+# artifact. This build is signed with the debug key (see android/app/build.gradle),
+# so it proves the app launches, but it will NOT install over an APK signed
+# with the original release key — uninstall the old KIDZ WORLD first.
+# Release-key signing can be added later with GitHub Secrets; no keystore
+# or password is stored in this repo.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter 3.27.4
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.27.4"
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Run tests
+        run: flutter test
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: kidz-world-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
