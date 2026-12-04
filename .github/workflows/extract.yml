@@ -1,0 +1,40 @@
+name: Extract project files
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip to repo root
+        run: |
+          set -e
+          if [ ! -f KIDZ_WORLD_GitHub_Actions.zip ]; then
+            echo "No zip file found, nothing to do."
+            exit 0
+          fi
+          unzip -o KIDZ_WORLD_GitHub_Actions.zip
+          ls -la
+          if [ -d kidzworld ]; then
+            cp -a kidzworld/. .
+            rm -rf kidzworld
+          fi
+          rm -f KIDZ_WORLD_GitHub_Actions.zip
+          ls -la
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Extract KIDZ WORLD project files"
+            git push
+          fi
